@@ -3,7 +3,7 @@
 A design system built end to end: tokens generated from one source file, 15 accessible React components, a
 documentation site that renders the real components, and a working AI chat interface assembled from them.
 
-**Live site:** not published yet. See [PUBLISH.md](./PUBLISH.md) for the two routes (GitHub Pages via the included workflow, or a single-file drop).
+**Live site:** https://pomagom13.github.io/strand/. Published to GitHub Pages by the included workflow on every push to main.
 
 The point of the repo is the chain, not a screenshot of it: change a value in `packages/tokens/tokens.json` and the CSS
 custom properties, the TypeScript types, the docs site and every component follow.
@@ -29,7 +29,7 @@ user's motion preference by accident.
 
 ### Components
 
-Button, TextField, Textarea, Select, Checkbox, Switch, Badge, Card, Avatar, Skeleton, Dialog, Tabs, Tooltip, Toast.
+Button, TextField, Textarea, Select, Checkbox, Switch, Badge, Card, Avatar, Skeleton, Dialog, Tabs, Tooltip, Toast, Table.
 
 Each one lives in its own folder with a `.tsx` and a `.module.css`. Behaviour that is usually bolted on later (focus
 traps, roving tabindex, live regions) is inside the component and covered by tests.
