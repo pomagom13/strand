@@ -466,3 +466,10 @@
     max-width: 90%;
   }
 }
+
+@media (max-width: 720px) {
+  /* the suggestions are the first thing a phone user taps in this demo */
+  .chat__suggestion {
+    min-height: 44px;
+  }
+}
