@@ -41,6 +41,9 @@ jobs:
 
       - run: npm ci
 
+      - name: Build tokens (the generated files are not committed)
+        run: npm run build:tokens
+
       - name: Type check
         run: npx tsc --noEmit -p tsconfig.json
 
