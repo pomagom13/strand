@@ -148,6 +148,12 @@
 }
 
 @media (max-width: 760px) {
+  /* when the toolbar wraps, the spacer would push the invite button to the
+     right of the next line instead of letting it flow */
+  .settings-toolbar__spacer {
+    display: none;
+  }
+
   .settings-form__row {
     grid-template-columns: minmax(0, 1fr);
   }
