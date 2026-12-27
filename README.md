@@ -1,6 +1,6 @@
 # Strand
 
-A design system built end to end: tokens generated from one source file, 14 accessible React components, a
+A design system built end to end: tokens generated from one source file, 15 accessible React components, a
 documentation site that renders the real components, and a working AI chat interface assembled from them.
 
 **Live site:** not published yet. See [PUBLISH.md](./PUBLISH.md) for the two routes (GitHub Pages via the included workflow, or a single-file drop).
