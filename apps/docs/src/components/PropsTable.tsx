@@ -24,11 +24,11 @@ export function PropsTable({ rows }: { rows: PropRow[] }) {
               <th scope="row">
                 <code>{row.name}</code>
               </th>
-              <td>
+              <td data-label="Type">
                 <code>{row.type}</code>
               </td>
-              <td>{row.default ? <code>{row.default}</code> : <span className="muted">—</span>}</td>
-              <td>{row.description}</td>
+              <td data-label="Default">{row.default ? <code>{row.default}</code> : <span className="muted">—</span>}</td>
+              <td data-label="Notes">{row.description}</td>
             </tr>
           ))}
         </tbody>
