@@ -1,0 +1,12 @@
+{
+  "name": "@strand/react",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "sideEffects": ["*.css"],
+  "peerDependencies": { "react": ">=18", "react-dom": ">=18" },
+  "dependencies": { "@strand/tokens": "0.1.0" }
+}

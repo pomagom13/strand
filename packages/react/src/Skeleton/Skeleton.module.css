@@ -1,0 +1,34 @@
+.skeleton {
+  display: block;
+  background-color: var(--strand-color-bg-muted);
+  background-image: linear-gradient(
+    90deg,
+    transparent 0%,
+    color-mix(in srgb, var(--strand-color-surface) 70%, transparent) 50%,
+    transparent 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.6s var(--strand-motion-ease-standard) infinite;
+}
+
+.radius-xs {
+  border-radius: var(--strand-radius-xs);
+}
+.radius-sm {
+  border-radius: var(--strand-radius-sm);
+}
+.radius-md {
+  border-radius: var(--strand-radius-md);
+}
+.radius-full {
+  border-radius: var(--strand-radius-full);
+}
+
+@keyframes shimmer {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}

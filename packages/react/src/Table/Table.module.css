@@ -1,0 +1,142 @@
+.wrap {
+  overflow-x: auto;
+  border: 1px solid var(--strand-color-border);
+  border-radius: var(--strand-radius-md);
+  background-color: var(--strand-color-surface);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--strand-text-size-14);
+}
+
+.caption {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.table thead th {
+  padding: 0;
+  border-bottom: 1px solid var(--strand-color-border);
+  background-color: var(--strand-color-bg-subtle);
+  font-size: var(--strand-text-size-11);
+  font-weight: var(--strand-text-weight-semibold);
+  letter-spacing: var(--strand-text-tracking-wider);
+  text-transform: uppercase;
+  color: var(--strand-color-text-muted);
+  text-align: left;
+  white-space: nowrap;
+}
+
+.table thead th:not(:has(button)) {
+  padding: var(--strand-space-10) var(--strand-space-16);
+}
+
+.sortButton {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--strand-space-6);
+  width: 100%;
+  padding: var(--strand-space-10) var(--strand-space-16);
+  border: 0;
+  background: none;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.sortButton:hover {
+  color: var(--strand-color-text);
+}
+
+.sortButton:focus-visible {
+  outline: 2px solid var(--strand-color-focus);
+  outline-offset: -2px;
+}
+
+.sortButtonActive {
+  color: var(--strand-color-text);
+}
+
+.sortIcon {
+  flex: none;
+  opacity: 0.35;
+  color: currentColor;
+  transition: transform var(--strand-motion-duration-fast) var(--strand-motion-ease-standard);
+}
+
+.sortIcon[data-active] {
+  opacity: 1;
+  color: var(--strand-color-accent-600);
+}
+
+.sortIcon[data-direction='descending'] {
+  transform: rotate(180deg);
+}
+
+.table tbody td {
+  padding: var(--strand-space-12) var(--strand-space-16);
+  border-bottom: 1px solid var(--strand-color-border);
+  color: var(--strand-color-text-secondary);
+  vertical-align: middle;
+}
+
+.table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.table tbody tr:hover td {
+  background-color: var(--strand-color-bg-subtle);
+}
+
+.dense tbody td {
+  padding: var(--strand-space-8) var(--strand-space-16);
+}
+
+.end {
+  text-align: right;
+}
+
+.table td.end {
+  text-align: right;
+}
+
+.empty {
+  padding: var(--strand-space-40) var(--strand-space-16) !important;
+  text-align: center;
+  color: var(--strand-color-text-muted);
+}
+
+@media (max-width: 720px) {
+  /* Fixed layout means a long cell truncates instead of widening the table and
+     pushing the last column, usually the row action, off the screen. */
+  .table {
+    table-layout: fixed;
+  }
+
+  .table thead th[data-priority='secondary'],
+  .table tbody td[data-priority='secondary'] {
+    display: none;
+  }
+
+  .table tbody td,
+  .sortButton,
+  .table thead th:not(:has(button)) {
+    padding-inline: var(--strand-space-12);
+  }
+
+  .table tbody td {
+    overflow: hidden;
+  }
+}

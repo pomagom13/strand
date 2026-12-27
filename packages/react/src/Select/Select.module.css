@@ -1,0 +1,38 @@
+.wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.select {
+  width: 100%;
+  height: 36px;
+  padding: 0 var(--strand-space-32) 0 var(--strand-space-12);
+  appearance: none;
+  border: 1px solid var(--strand-color-border-strong);
+  border-radius: var(--strand-radius-sm);
+  background-color: var(--strand-color-surface);
+  color: var(--strand-color-text);
+  font: inherit;
+  font-size: var(--strand-text-size-14);
+  cursor: pointer;
+}
+
+.select:focus-visible {
+  outline: none;
+  border-color: var(--strand-color-focus);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--strand-color-focus) 22%, transparent);
+}
+
+.select[aria-invalid='true'] {
+  border-color: var(--strand-color-danger-600);
+}
+
+.chevron {
+  position: absolute;
+  right: var(--strand-space-12);
+  width: 12px;
+  height: 12px;
+  color: var(--strand-color-text-muted);
+  pointer-events: none;
+}

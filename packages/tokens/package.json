@@ -1,0 +1,27 @@
+{
+  "name": "@strand/tokens",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./tokens.css": "./dist/tokens.css",
+    "./tokens.json": "./tokens.json",
+    "./skins.css": "./dist/skins.css",
+    "./skins": {
+      "types": "./dist/skins.d.ts",
+      "default": "./dist/skins.js"
+    }
+  },
+  "files": [
+    "dist",
+    "tokens.json"
+  ],
+  "scripts": {
+    "build": "node build.mjs"
+  }
+}

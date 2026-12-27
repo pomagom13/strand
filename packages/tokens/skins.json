@@ -1,0 +1,252 @@
+{
+  "ledger": {
+    "meta": {
+      "label": "Ledger",
+      "typeface": "Fraunces (display), Instrument Sans (text)",
+      "licence": "SIL Open Font License 1.1",
+      "device": "Numbered hairline rules",
+      "note": "A printed page: serif display, ink and paper, one burnt-orange spot, every section numbered under a rule."
+    },
+    "color": {
+      "neutral": {
+        "0": "#FFFFFF",
+        "25": "#FCFBFA",
+        "50": "#F7F5F2",
+        "100": "#F1EDE8",
+        "200": "#E5DFD7",
+        "300": "#D0C7BC",
+        "400": "#A89D90",
+        "500": "#7F7467",
+        "600": "#60564B",
+        "700": "#453D34",
+        "800": "#2C261F",
+        "900": "#1A1612",
+        "950": "#100D0A"
+      },
+      "accent": {
+        "50": "#F4F1EC",
+        "100": "#E9E4DC",
+        "200": "#D5CDC1",
+        "300": "#B8AC9B",
+        "400": "#8E8271",
+        "500": "#645B4E",
+        "600": "#2E2822",
+        "700": "#201B16",
+        "800": "#16120F",
+        "900": "#0E0B09"
+      },
+      "accent-contrast": "#FFFFFF",
+      "success": {
+        "50": "#E9F5EE",
+        "100": "#CFE9DB",
+        "600": "#1D6B45",
+        "700": "#145034"
+      },
+      "warning": {
+        "50": "#FBF2E0",
+        "100": "#F5E3BE",
+        "600": "#8A5A00",
+        "700": "#6B4600"
+      },
+      "danger": {
+        "50": "#FBEBEC",
+        "100": "#F7D7D9",
+        "600": "#C2182B",
+        "700": "#9C1222"
+      },
+      "bg": "#FFFFFF",
+      "bg-subtle": "#F7F5F2",
+      "bg-muted": "#F1EDE8",
+      "bg-inverse": "#1A1612",
+      "surface": "#FFFFFF",
+      "border": "#E5DFD7",
+      "border-strong": "#D0C7BC",
+      "text": "#1A1612",
+      "text-secondary": "#453D34",
+      "text-muted": "#60564B",
+      "text-inverse": "#FCFBFA",
+      "focus": "#2E2822",
+      "danger-contrast": "#FFFFFF"
+    },
+    "dark": {
+      "bg": "#12100D",
+      "bg-subtle": "#1A1612",
+      "bg-muted": "#241F19",
+      "bg-inverse": "#F7F5F2",
+      "surface": "#1A1612",
+      "border": "#332C25",
+      "border-strong": "#4A4038",
+      "text": "#F5F1EA",
+      "text-secondary": "#D0C7BC",
+      "text-muted": "#A89D90",
+      "text-inverse": "#12100D",
+      "focus": "#E5DFD7",
+      "accent-contrast": "#12100D",
+      "accent": {
+        "50": "#241F19",
+        "100": "#2E2822",
+        "200": "#3B342C",
+        "600": "#E5DFD7",
+        "700": "#F5F1EA",
+        "800": "#FBF8F3"
+      },
+      "success": {
+        "50": "#0E2418",
+        "100": "#163525",
+        "600": "#46A876",
+        "700": "#96E3B7"
+      },
+      "warning": {
+        "50": "#2A1F0A",
+        "100": "#3D2E10",
+        "600": "#C98A1F",
+        "700": "#F5CE8A"
+      },
+      "danger": {
+        "50": "#2C1013",
+        "100": "#43171C",
+        "600": "#C8323F",
+        "700": "#F7B2B9"
+      },
+      "danger-contrast": "#FFFFFF"
+    },
+    "radius": {
+      "xs": "2px",
+      "sm": "3px",
+      "md": "4px",
+      "lg": "6px",
+      "xl": "8px",
+      "full": "999px"
+    },
+    "font": {
+      "display": "'Fraunces Variable', ui-serif, Georgia, 'Times New Roman', serif",
+      "sans": "'Instrument Sans Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif",
+      "mono": "'JetBrains Mono Variable', ui-monospace, SFMono-Regular, Menlo, monospace"
+    }
+  },
+  "signal": {
+    "meta": {
+      "label": "Signal",
+      "typeface": "Space Grotesk (display and text), JetBrains Mono (labels)",
+      "licence": "SIL Open Font License 1.1",
+      "device": "Registration ticks and mono labels",
+      "note": "An instrument panel: squared corners, measured grid, process blue, every panel marked with corner ticks and a numbered label."
+    },
+    "color": {
+      "neutral": {
+        "0": "#FFFFFF",
+        "25": "#FAFBFC",
+        "50": "#F4F6F8",
+        "100": "#EBEEF2",
+        "200": "#DDE2E8",
+        "300": "#C4CCD5",
+        "400": "#97A2AE",
+        "500": "#6E7A87",
+        "600": "#525D69",
+        "700": "#3A434D",
+        "800": "#232A32",
+        "900": "#12171C",
+        "950": "#0A0E12"
+      },
+      "accent": {
+        "50": "#EDF2FF",
+        "100": "#DBE5FF",
+        "200": "#B9CBFF",
+        "300": "#8FACFF",
+        "400": "#5F86FA",
+        "500": "#3661F0",
+        "600": "#1F45D8",
+        "700": "#1836AE",
+        "800": "#132A86",
+        "900": "#0E2065"
+      },
+      "accent-contrast": "#FFFFFF",
+      "success": {
+        "50": "#E8F6EF",
+        "100": "#CCEBDD",
+        "600": "#10714A",
+        "700": "#0B5437"
+      },
+      "warning": {
+        "50": "#FCF3E1",
+        "100": "#F7E5C2",
+        "600": "#8A5A00",
+        "700": "#6B4600"
+      },
+      "danger": {
+        "50": "#FCECEC",
+        "100": "#F8D8D8",
+        "600": "#C0202B",
+        "700": "#99161F"
+      },
+      "bg": "#FFFFFF",
+      "bg-subtle": "#F4F6F8",
+      "bg-muted": "#EBEEF2",
+      "bg-inverse": "#12171C",
+      "surface": "#FFFFFF",
+      "border": "#DDE2E8",
+      "border-strong": "#C4CCD5",
+      "text": "#12171C",
+      "text-secondary": "#3A434D",
+      "text-muted": "#525D69",
+      "text-inverse": "#FAFBFC",
+      "focus": "#1F45D8",
+      "danger-contrast": "#FFFFFF"
+    },
+    "dark": {
+      "bg": "#0A0E12",
+      "bg-subtle": "#12171C",
+      "bg-muted": "#1B2229",
+      "bg-inverse": "#F4F6F8",
+      "surface": "#12171C",
+      "border": "#232A32",
+      "border-strong": "#3A434D",
+      "text": "#F4F6F8",
+      "text-secondary": "#C4CCD5",
+      "text-muted": "#97A2AE",
+      "text-inverse": "#0A0E12",
+      "focus": "#8FACFF",
+      "accent-contrast": "#FFFFFF",
+      "accent": {
+        "50": "#0E1A3D",
+        "100": "#142454",
+        "200": "#1B2F70",
+        "600": "#3B62F0",
+        "700": "#B9C9FF",
+        "800": "#D6E0FF"
+      },
+      "success": {
+        "50": "#08251A",
+        "100": "#0D3324",
+        "600": "#2E9E6A",
+        "700": "#8FE3B4"
+      },
+      "warning": {
+        "50": "#2A1F0A",
+        "100": "#3D2E10",
+        "600": "#C98A1F",
+        "700": "#F5CE8A"
+      },
+      "danger": {
+        "50": "#2A0F12",
+        "100": "#3E161A",
+        "600": "#C8323F",
+        "700": "#F7B2B9"
+      },
+      "danger-contrast": "#FFFFFF"
+    },
+    "radius": {
+      "xs": "0px",
+      "sm": "0px",
+      "md": "0px",
+      "lg": "0px",
+      "xl": "0px",
+      "full": "999px"
+    },
+    "font": {
+      "display": "'Space Grotesk Variable', ui-sans-serif, system-ui, sans-serif",
+      "sans": "'Space Grotesk Variable', ui-sans-serif, system-ui, sans-serif",
+      "mono": "'JetBrains Mono Variable', ui-monospace, SFMono-Regular, Menlo, monospace"
+    }
+  }
+}

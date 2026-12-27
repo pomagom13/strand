@@ -1,0 +1,85 @@
+.row {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--strand-space-8);
+}
+
+.control {
+  position: relative;
+  display: inline-flex;
+  flex: none;
+  width: 18px;
+  height: 18px;
+  margin-top: 1px;
+}
+
+.input {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  appearance: none;
+  border: 1px solid var(--strand-color-border-strong);
+  border-radius: var(--strand-radius-xs);
+  background-color: var(--strand-color-surface);
+  cursor: pointer;
+  transition:
+    background-color var(--strand-motion-duration-fast) var(--strand-motion-ease-standard),
+    border-color var(--strand-motion-duration-fast) var(--strand-motion-ease-standard);
+}
+
+.input:checked {
+  background-color: var(--strand-color-accent-600);
+  border-color: var(--strand-color-accent-600);
+}
+
+.input:focus-visible {
+  outline: 2px solid var(--strand-color-focus);
+  outline-offset: 2px;
+}
+
+.input:disabled {
+  background-color: var(--strand-color-bg-muted);
+  cursor: not-allowed;
+}
+
+.input[aria-invalid='true'] {
+  border-color: var(--strand-color-danger-600);
+}
+
+.tick {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 12px;
+  height: 12px;
+  color: #fff;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.input:checked + .tick {
+  opacity: 1;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.label {
+  font-size: var(--strand-text-size-14);
+  color: var(--strand-color-text);
+  line-height: var(--strand-text-leading-snug);
+  cursor: pointer;
+}
+
+.hint {
+  font-size: var(--strand-text-size-12);
+  color: var(--strand-color-text-muted);
+}
+
+.error {
+  font-size: var(--strand-text-size-12);
+  color: var(--strand-color-danger-700);
+}
