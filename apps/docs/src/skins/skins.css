@@ -328,8 +328,11 @@
   --skin-grid: color-mix(in srgb, var(--strand-color-border) 90%, transparent);
 }
 
+html[data-skin='signal'] {
+  --docs-topbar-h: 56px;
+}
+
 [data-skin='signal'] .topbar {
-  height: 56px;
   border-bottom: 1px solid var(--strand-color-border-strong);
   background-color: var(--strand-color-bg);
   backdrop-filter: none;
