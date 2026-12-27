@@ -3,6 +3,9 @@
   --docs-rail: 248px;
   --docs-rail-right: 208px;
   --docs-gutter: clamp(20px, 4vw, 56px);
+  /* the one number the sticky sidebar and the sticky mobile nav measure from;
+     a skin can change the bar's height without leaving a gap under it */
+  --docs-topbar-h: 60px;
   color-scheme: light;
 }
 
@@ -83,7 +86,7 @@ kbd {
   align-items: center;
   justify-content: space-between;
   gap: var(--strand-space-16);
-  height: 60px;
+  height: var(--docs-topbar-h);
   padding-inline: var(--docs-gutter);
   border-bottom: 1px solid var(--strand-color-border);
   background-color: color-mix(in srgb, var(--strand-color-bg) 86%, transparent);
@@ -208,8 +211,8 @@ kbd {
 
 .sidebar {
   position: sticky;
-  top: 60px;
-  height: calc(100vh - 60px);
+  top: var(--docs-topbar-h);
+  height: calc(100vh - var(--docs-topbar-h));
   overflow-y: auto;
   overscroll-behavior: contain;
   scrollbar-width: thin;
@@ -470,6 +473,65 @@ ul.notes li {
   color: var(--strand-color-text);
 }
 
+/* Four columns do not fit a phone, and a horizontally scrolled table hides the
+   notes column entirely. Below 720px each prop becomes its own block: the name,
+   then type, default and notes on labelled lines. */
+@media (max-width: 720px) {
+  .props-table thead {
+    display: none;
+  }
+
+  .props-table,
+  .props-table tbody,
+  .props-table tr,
+  .props-table th,
+  .props-table td {
+    display: block;
+    width: auto;
+  }
+
+  .props-table {
+    border-top: 1px solid var(--strand-color-border);
+  }
+
+  .props-table tr {
+    padding: var(--strand-space-12) 0;
+    border-bottom: 1px solid var(--strand-color-border);
+  }
+
+  .props-table tbody tr:last-child {
+    border-bottom: 0;
+  }
+
+  .props-table tbody th {
+    padding: 0 0 var(--strand-space-6);
+    border: 0;
+    white-space: normal;
+  }
+
+  .props-table td {
+    display: grid;
+    grid-template-columns: 72px minmax(0, 1fr);
+    gap: var(--strand-space-8);
+    padding: 3px 0;
+    border: 0;
+  }
+
+  .props-table td::before {
+    content: attr(data-label);
+    padding-top: 3px;
+    font-size: var(--strand-text-size-11);
+    font-weight: var(--strand-text-weight-semibold);
+    letter-spacing: var(--strand-text-tracking-wider);
+    text-transform: uppercase;
+    color: var(--strand-color-text-muted);
+  }
+
+  .props-table code {
+    overflow-wrap: anywhere;
+  }
+}
+
 /* token display */
 .token-grid {
   display: grid;
@@ -639,6 +701,24 @@ ul.notes li {
   .skin-select {
     display: inline-flex;
   }
+
+  .skin-select select {
+    min-height: 44px;
+    padding: 0 var(--strand-space-10);
+    font-size: var(--strand-text-size-13);
+  }
+
+  /* the switch keeps its 34x20 look; only the tap area around it grows */
+  .topbar button[role='switch'] {
+    position: relative;
+  }
+
+  .topbar button[role='switch']::after {
+    content: '';
+    position: absolute;
+    inset: -12px -6px;
+    border-radius: var(--strand-radius-full);
+  }
 }
 
 @media (max-width: 1240px) {
@@ -654,7 +734,7 @@ ul.notes li {
 @media (max-width: 900px) {
   .mobile-nav {
     position: sticky;
-    top: 60px;
+    top: var(--docs-topbar-h);
     z-index: var(--strand-z-sticky);
     display: block;
     padding-inline: var(--docs-gutter);
@@ -699,11 +779,18 @@ ul.notes li {
     display: flex;
     flex-wrap: wrap;
     gap: var(--strand-space-6);
+    margin: 0;
+    padding: 0;
+    list-style: none;
   }
 
   .mobile-nav__panel .sidebar__link {
+    display: inline-flex;
+    align-items: center;
+    /* a 44px row: the chips are the only navigation on a phone */
+    min-height: 44px;
     margin-left: 0;
-    padding: 4px var(--strand-space-10);
+    padding: 0 var(--strand-space-12);
     border: 1px solid var(--strand-color-border);
     border-radius: var(--strand-radius-full);
     font-size: var(--strand-text-size-13);
