@@ -5,7 +5,7 @@ export function ComponentsIndex() {
   return (
     <>
       <p className="eyebrow">Components</p>
-      <h1 className="page-title">Fourteen pieces, one vocabulary.</h1>
+      <h1 className="page-title">Fifteen pieces, one vocabulary.</h1>
       <p className="page-lede">
         Each component is a typed React component with its own CSS Module, and each page shows the live component, the
         code that produced it, its props, and the accessibility decisions behind it.
