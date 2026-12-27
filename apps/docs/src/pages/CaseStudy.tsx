@@ -68,7 +68,7 @@ export function CaseStudy() {
 
       <h2 className="section">Where this build stops</h2>
       <p>
-        Fourteen components is a foundation, not a finished system. A combobox, a menu button and a data table with
+        Fifteen components is a foundation, not a finished system. A combobox, a menu button and a data table with
         sorting are the next three, and the data table is the one I would do first because it is where every app I have
         worked on loses the most time. There is also no visual regression testing here yet, and no real screen reader
         pass. The accessibility page says the same thing, in the same words, so the claim and the gap stay honest.
