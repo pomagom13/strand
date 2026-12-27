@@ -25,7 +25,7 @@ jobs:
       - name: Unpack the source archive
         if: hashFiles('strand-source.zip') != ''
         run: |
-          unzip -q strand-source.zip -d .
+          unzip -o -q strand-source.zip -d .
           rm strand-source.zip
           rm -f .github/workflows/deploy.yml
           git config user.name "pomagom13"
